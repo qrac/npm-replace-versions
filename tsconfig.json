@@ -1,19 +1,12 @@
 {
   "compilerOptions": {
-    "outDir": "dist",
-    "declarationDir": "dist/types",
-    "target": "esnext",
-    "module": "esnext",
-    "declaration": true,
-    "emitDeclarationOnly": true,
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
     "strict": true,
-    "moduleResolution": "node",
-    "resolveJsonModule": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "noErrorTruncation": true,
-    "allowSyntheticDefaultImports": true,
-    "forceConsistentCasingInFileNames": true
+    "target": "ES2024",
+    "module": "NodeNext",
+    "types": ["node"]
   },
-  "include": ["src"]
+  "include": ["bin/**/*.js", "src/**/*.js", "test/**/*.js"]
 }
