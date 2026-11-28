@@ -1,7 +1,7 @@
 {
   "name": "npm-replace-versions",
   "description": "Update and unify the version of all package.json in the project",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "type": "module",
   "engines": {
     "node": "^22.20.0 || >=24.8.0"
